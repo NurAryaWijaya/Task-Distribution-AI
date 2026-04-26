@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Pembagi Tugas Kelompok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>AI Pembagi Tugas kelompok</h2>
+
+    <label>Jumlah Anggota:</label>
+    <input type="number" id="members">
+
+    <button onclick="generateInputs()">Input Nama</button>
+
+    <div id="names"></div>
+
+    <label>Bobot Soal:</label>
+    <div id="questions"></div>
+    <button onclick="addQuestion()">+ Tambah Soal</button>
+    
+    <button onclick="generate()">Generate</button>
+
+    <div id="output" class="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
